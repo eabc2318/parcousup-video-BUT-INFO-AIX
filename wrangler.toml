@@ -1,0 +1,8 @@
+name = "parcoursup"
+pages_build_output_dir = "./dist"
+compatibility_date = "2025-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[r2_buckets]]
+binding = "VIDEO_BUCKET"
+bucket_name = "video-bucket"
