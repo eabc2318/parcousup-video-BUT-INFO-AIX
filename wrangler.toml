@@ -1,7 +1,11 @@
-name = "parcoursup"
-pages_build_output_dir = "./dist"
+name = "parcoursup-video-but-info-aix"
+main = "./dist/_worker.js/index.js"
 compatibility_date = "2025-01-01"
 compatibility_flags = ["nodejs_compat"]
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
 
 [[r2_buckets]]
 binding = "VIDEO_BUCKET"
